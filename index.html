@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marulho Beachwear | Biquínis com a força do mar</title>
+<meta name="description" content="Marulho: biquínis com modelagem firme e personalidade. Coleção de estreia em breve. Entre na lista de espera.">
+<meta property="og:title" content="Marulho Beachwear">
+<meta property="og:description" content="Biquínis com a força do mar. Coleção de estreia em breve.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2A33">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="#topo" aria-label="Marulho"><img src="assets/logo.svg" alt="Marulho Beachwear"></a>
+    <nav>
+      <a href="#colecoes">Coleções</a>
+      <a href="#lista">Lista</a>
+      <a href="marca.html">Marca</a>
+      <a href="logos.html">Logos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Beachwear</p>
+      <h1>Marulho.<br><em>A força</em> do mar<br>no seu corpo.</h1>
+      <p class="lead">Biquínis com modelagem firme, cor de verdade e a confiança de quem não pede licença pra chegar na praia.</p>
+      <a class="btn" href="#lista">Entrar na lista de estreia</a>
+      <a class="btn ghost" href="#colecoes">Ver o universo</a>
+    </div>
+    <svg class="onda" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C160 90 320 90 480 50S800 10 960 50 1280 90 1440 50V90H0Z" fill="#F6F1E7"/></svg>
+  </div>
+
+  <section class="manifesto">
+    <div class="wrap">
+      <p class="eyebrow">Manifesto</p>
+      <p>Marulho é o som da onda que vem de longe e <strong>chega inteira</strong>. A gente faz biquíni pra mulher que entra no mar assim: sem pressa, sem desculpa e sem diminuir o passo.</p>
+    </div>
+  </section>
+
+  <section id="colecoes">
+    <div class="wrap">
+      <p class="eyebrow">Universo da marca</p>
+      <h2>Três marés, três jeitos de chegar.</h2>
+      <div class="grid">
+        <article class="card c1"><small>Maré cheia</small><h3>Preamar</h3><p>O auge da maré. Peças estruturadas, de presença forte.</p></article>
+        <article class="card c2"><small>Ar de praia</small><h3>Salitre</h3><p>Tons de areia e sal. O básico que nunca sai de moda.</p></article>
+        <article class="card c3"><small>Onda quebrando</small><h3>Rebentação</h3><p>Cor viva e corte ousado, pra quem vai pra frente.</p></article>
+      </div>
+      <p class="aviso">Os nomes de linha são conceito de marca. As peças, tecidos e preços serão divulgados no lançamento.</p>
+    </div>
+  </section>
+
+  <section class="valores">
+    <div class="wrap">
+      <p class="eyebrow">No que a gente acredita</p>
+      <div class="grid">
+        <div><h3>Firmeza</h3><p>Modelagem pensada para sustentar, sem apertar o dia.</p></div>
+        <div><h3>Presença</h3><p>Cor e corte com personalidade. Nada de peça que passa despercebida.</p></div>
+        <div><h3>Verdade</h3><p>Fala clara sobre tamanho, tecido e prazo. Sem promessa que o mar leva.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lista" id="lista">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#7FC6C0">Coleção de estreia</p>
+      <h2>Quer ser a primeira a saber?</h2>
+      <p>Estamos finalizando a primeira coleção. Quem entrar na lista recebe o aviso do lançamento antes de todo mundo.</p>
+      <a class="btn" id="cta" href="#lista">Entrar na lista</a>
+      <p class="aviso" id="aviso" hidden>O canal de contato será ativado no lançamento. Volte em breve.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-claro.svg" alt="Marulho Beachwear">
+    <span>© 2026 Marulho Beachwear. Todos os direitos reservados.</span>
+  </div>
+</footer>
+
+<script>
+// Preencha com o número da Laura (somente dígitos, com DDI e DDD: ex. "5585999999999") para ativar o botão.
+const WHATSAPP = "";
+const cta = document.getElementById("cta");
+if (WHATSAPP) {
+  cta.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Oi! Quero entrar na lista da Marulho.");
+  cta.target = "_blank"; cta.rel = "noopener";
+} else {
+  cta.addEventListener("click", function (e) { e.preventDefault(); document.getElementById("aviso").hidden = false; });
+}
+</script>
+</body>
+</html>
