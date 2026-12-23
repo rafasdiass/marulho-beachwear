@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marulho | Produto, telas, sistema e lançamento</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.telas{display:flex;gap:var(--s2);overflow-x:auto;padding:var(--s1) 0 var(--s2);scroll-snap-type:x mandatory}
+.tela{flex:0 0 190px;scroll-snap-align:start;background:#fff;border:2px solid var(--mar);border-radius:22px;padding:.8rem;font-size:.72rem;min-height:340px;display:flex;flex-direction:column;gap:.45rem}
+.tela h4{font-family:var(--serif);font-size:.95rem;margin-bottom:.1rem}
+.tela .bl{background:var(--sal);border:1px dashed rgba(11,42,51,.4);border-radius:8px;padding:.45rem}
+.tela .bl.alto{min-height:70px}
+.tela .cta{background:var(--mar);color:var(--sal);border-radius:999px;text-align:center;padding:.5rem;margin-top:auto;font-weight:500}
+.tela .cta.coral{background:var(--sol-claro);color:var(--mar)}
+.tela small{opacity:.7}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="index.html"><img src="assets/logo.svg" alt="Marulho"></a>
+<nav><a href="index.html">Site</a><a href="marca.html">Marca</a><a href="negocio.html">Negócio</a><a href="produto.html">Produto</a><a href="vendas.html">Vendas</a></nav></div></header>
+
+<main class="wrap doc" style="padding-top:var(--s3);padding-bottom:var(--s5)">
+  <p class="eyebrow">C5 a C8 · Produto, telas, sistema e implementação</p>
+  <h1 style="font-size:clamp(2rem,8vw,3.4rem)">Produto Marulho</h1>
+
+  <h2>C5. Produto</h2>
+  <h3>Mapa de atividades (backbone)</h3>
+  <div class="flow">
+    <div><b>Descobrir</b><br>Reel, Stories, indicação</div>
+    <div><b>Entrar na lista</b><br>WhatsApp em 1 toque</div>
+    <div><b>Escolher</b><br>Modelo, cor, tamanho</div>
+    <div><b>Pagar</b><br>Pix, separação da peça</div>
+    <div><b>Receber</b><br>Entrega ou retirada</div>
+    <div><b>Postar e voltar</b><br>#chegueinteira, Maré 02</div>
+  </div>
+  <h3>Momento de valor (AHA)</h3>
+  <p><b>"A peça serviu e eu me senti inteira."</b> O processo todo existe para chegar aí. Por isso o guia de medidas e a ajuda pelo WhatsApp são produto, não atendimento acessório. Métrica do AHA: percentual de clientes que não pedem troca e postam foto.</p>
+  <h3>Story map e releases</h3>
+  <div class="tabela"><table>
+    <tr><th>Release</th><th>Valor entregue</th><th>Stories principais</th></tr>
+    <tr><td><b>R0 Esqueleto</b></td><td>Vende a primeira peça de ponta a ponta</td><td>Site de lista, WhatsApp, Pix manual, entrega local</td></tr>
+    <tr><td><b>R1 Maré 01</b></td><td>Lote de estreia e preço de estreia</td><td>Contador de vagas, guia de medidas, troca de tamanho, planilha de pedidos</td></tr>
+    <tr><td><b>R2 Recompra</b></td><td>Cliente volta e indica</td><td>Pós-venda, pedido de foto, cupom de indicação, combo de 2</td></tr>
+    <tr><td><b>R3 Loja</b></td><td>Compra sozinha, sem atendimento</td><td>Loja com carrinho (Nuvemshop ou similar), Pix e cartão, frete calculado</td></tr>
+  </table></div>
+  <p><b>Walking skeleton (R0):</b> uma pessoa vê o Reel, toca no link da bio, cai no site, aperta "Quero chegar inteira", abre o WhatsApp com mensagem pronta, a Laura responde, a cliente paga no Pix e recebe a peça. Esse caminho já funciona sem sistema nenhum além do site.</p>
+
+  <h3>Fluxos de tarefa</h3>
+  <div class="tabela"><table>
+    <tr><th>Fluxo</th><th>Ator e objetivo</th><th>Passos</th><th>Saída</th></tr>
+    <tr><td>1. Comprar</td><td>Cliente quer uma peça</td><td>Toca no CTA, WhatsApp abre com texto pronto, informa tamanho e cor, recebe a oferta, paga no Pix, envia o comprovante</td><td>Pedido confirmado com prazo</td></tr>
+    <tr><td>2. Escolher tamanho</td><td>Cliente em dúvida</td><td>Abre o guia, mede busto e quadril, compara à tabela, ou manda as medidas para a Laura confirmar</td><td>Tamanho definido e registrado</td></tr>
+    <tr><td>3. Trocar</td><td>Cliente cuja peça não serviu</td><td>Avisa em até 7 dias, devolve sem uso e com etiqueta, a Laura envia o novo tamanho</td><td>Uma troca concluída</td></tr>
+  </table></div>
+
+  <h3>Documento de regras de negócio (fonte única)</h3>
+  <div class="tabela"><table>
+    <tr><th>Regra</th><th>Valor proposto</th><th>Quem decide</th></tr>
+    <tr><td>Preço</td><td>R$ 49,90; estreia R$ 44,90 (30 primeiras); 2 por R$ 89,90</td><td>Laura</td></tr>
+    <tr><td>Pagamento</td><td>Pix (preferido), cartão à vista; parcelado só com taxa repassada</td><td>Laura</td></tr>
+    <tr><td>Reserva</td><td>Peça separada por 24 horas após o pedido; expira sem Pix</td><td>Laura</td></tr>
+    <tr><td>Entrega</td><td>Fortaleza: entrega local combinada. Fora: Correios, frete pago pela cliente</td><td>Laura</td></tr>
+    <tr><td>Prazo</td><td>Estoque pronto: até 2 dias úteis em Fortaleza. Sob encomenda: prazo informado antes do Pix</td><td>Laura</td></tr>
+    <tr><td>Troca</td><td>1 troca de tamanho em até 7 dias, peça sem uso e com etiqueta. Frete de ida paga pela marca na primeira troca</td><td>Laura</td></tr>
+    <tr><td>Higiene</td><td>Peça íntima de praia sem troca por arrependimento depois de usada (norma de higiene). Informado antes da compra</td><td>Laura e contador</td></tr>
+    <tr><td>Vagas de estreia</td><td>30; contador real; depois da 30ª o preço sobe</td><td>Laura</td></tr>
+    <tr><td>Estoque</td><td>Lote por tamanho definido pela lista. Nada de "últimas peças" sem ser verdade</td><td>Laura</td></tr>
+  </table></div>
+  <p class="aviso">Trocas de produtos comprados online têm regras do Código de Defesa do Consumidor (direito de arrependimento em até 7 dias). Confirme com o contador ou advogado como isso se aplica a peças íntimas antes de publicar a política.</p>
+  <p><span class="tag pend">gate aberto</span> Filmar mentalmente o caminho de ponta a ponta sem lacuna: a Laura precisa responder os "quem decide" acima.</p>
+
+  <h2>C6. Telas (mobile-first)</h2>
+  <p>Wireframes de baixa fidelidade das telas críticas, na ordem do fluxo de compra. Deslize para o lado. Cada tela tem um único botão principal, em coral sobre fundo escuro ou em azul-petróleo sobre fundo claro, sempre com contraste acima de 4,5:1.</p>
+  <div class="telas">
+    <div class="tela"><h4>1. Home</h4><div class="bl alto">Logo + frase "Chegue inteira."</div><div class="bl">Prova: modelagem firme, Pix, entrega</div><div class="cta coral">Quero chegar inteira</div></div>
+    <div class="tela"><h4>2. Maré 01</h4><div class="bl">3 passos: lista, tamanho, Pix</div><div class="bl alto">Fotos do lote</div><div class="bl"><small>Vagas restantes: 30</small></div><div class="cta">Escolher meu tamanho</div></div>
+    <div class="tela"><h4>3. Tamanho</h4><div class="bl alto">Guia de medidas</div><div class="bl">P · M · G · GG</div><div class="bl"><small>Em dúvida? Fale com a Laura</small></div><div class="cta">Continuar</div></div>
+    <div class="tela"><h4>4. Oferta</h4><div class="bl alto"><b>R$ 44,90</b><br><small>estreia, 30 primeiras</small></div><div class="bl">2 por R$ 89,90</div><div class="bl"><small>Troca de tamanho garantida</small></div><div class="cta coral">Pedir no WhatsApp</div></div>
+    <div class="tela"><h4>5. WhatsApp</h4><div class="bl alto">Mensagem pronta: modelo, cor, tamanho</div><div class="bl"><small>Resposta da Laura</small></div><div class="cta">Enviar</div></div>
+    <div class="tela"><h4>6. Confirmação</h4><div class="bl alto">Pix, prazo e peça separada por 24h</div><div class="bl"><small>Verde-espuma: tudo certo</small></div><div class="cta">Mandar comprovante</div></div>
+  </div>
+  <p><span class="tag pend">gate aberto</span> Passar o fluxo no celular de 5 mulheres sem ajuda e cronometrar até a mensagem do WhatsApp. Meta: menos de 60 segundos.</p>
+
+  <h3>Padrões de mobile-first adotados no site</h3>
+  <ul>
+    <li>Estilo base para celular; telas maiores entram por <code>min-width</code>.</li>
+    <li>Botões com 52 px de altura e largura total no celular.</li>
+    <li>Barra fixa de compra no rodapé, com área segura para iPhone.</li>
+    <li>Menu em linha rolável, sem hambúrguer.</li>
+    <li>Tabelas largas rolam na horizontal em vez de quebrar.</li>
+    <li>Fonte de 17 px, sem texto menor que 12 px em elementos informativos.</li>
+  </ul>
+
+  <h2>C7. Sistema</h2>
+  <h3>Contexto (C4, nível 1)</h3>
+  <div class="flow">
+    <div><b>Cliente</b><br>Instagram, site, WhatsApp</div>
+    <div><b>Marulho (site estático)</b><br>GitHub Pages, sem servidor</div>
+    <div><b>Laura</b><br>WhatsApp Business, planilha de pedidos</div>
+    <div><b>Externos</b><br>Pix (banco), entregador ou Correios</div>
+  </div>
+  <h3>Containers hoje (R0 e R1) e depois (R3)</h3>
+  <ul>
+    <li><b>Hoje:</b> site estático no GitHub Pages, WhatsApp Business e uma planilha para pedidos e estoque. Custo próximo de zero.</li>
+    <li><b>R3:</b> loja em plataforma pronta (Nuvemshop ou equivalente), com checkout, Pix e cartão, frete calculado e painel de pedidos.</li>
+  </ul>
+  <h3>Decisões (ADR)</h3>
+  <div class="tabela"><table>
+    <tr><th>Decisão</th><th>Por quê</th><th>Alternativa descartada</th><th>Consequência</th></tr>
+    <tr><td>Site estático e WhatsApp primeiro</td><td>Valida a demanda com custo mínimo</td><td>Montar loja completa antes de saber se vende</td><td>Pedido é manual; trocar a ferramenta quando passar de uns 30 pedidos por semana</td></tr>
+    <tr><td>Pix como pagamento principal</td><td>Taxa de 0,99% contra 4,98% do cartão</td><td>Cartão como padrão</td><td>Margem maior; algumas clientes pedirão cartão</td></tr>
+    <tr><td>Sem frete grátis</td><td>A sobra de R$ 21 não comporta frete</td><td>Frete grátis para todos</td><td>Entrega local e frete destacado</td></tr>
+    <tr><td>Uma marca, lotes numerados</td><td>Toda a atenção vai para o nome Marulho</td><td>Linhas com nomes próprios</td><td>Fica fácil lembrar e crescer</td></tr>
+  </table></div>
+  <h3>Sequência crítica: pedido</h3>
+  <ol>
+    <li>Cliente toca no botão e o WhatsApp abre com texto pronto.</li>
+    <li>Laura confirma modelo, cor e tamanho e informa o preço da vez.</li>
+    <li>Laura envia a chave Pix; a cliente paga e manda o comprovante.</li>
+    <li>Laura confere o Pix, baixa o estoque na planilha e confirma o prazo.</li>
+    <li>Entrega; Laura pede a foto com #chegueinteira.</li>
+  </ol>
+  <p><span class="tag pend">gate aberto</span> Uma pessoa nova na equipe conseguir operar um pedido lendo só esta página.</p>
+
+  <h2>C8. Implementação e lançamento</h2>
+  <div class="tabela"><table>
+    <tr><th>Release</th><th>Gate de sucesso (definido antes)</th><th>Métrica</th></tr>
+    <tr><td>R0</td><td>1 venda real de ponta a ponta</td><td>Pedido pago e entregue</td></tr>
+    <tr><td>R1 Maré 01</td><td>30 pré-vendas em 14 dias</td><td>Lista → pedido pago ≥ 15%</td></tr>
+    <tr><td>R2</td><td>20% de recompra ou indicação em 60 dias</td><td>Clientes que voltam</td></tr>
+    <tr><td>R3</td><td>50% dos pedidos sem atendimento humano</td><td>Pedidos feitos direto no checkout</td></tr>
+  </table></div>
+  <h3>Checklist de pré-lançamento</h3>
+  <ul>
+    <li>INPI: Marulho nas classes 25 e 35 consultado.</li>
+    <li>Domínio e @ do Instagram reservados.</li>
+    <li>Número do WhatsApp preenchido no <code>index.html</code>.</li>
+    <li>MEI ou ME definido com o contador, para saber o imposto da calculadora.</li>
+    <li>Etiqueta e embalagem com a frase "Chegue inteira."</li>
+    <li>Fotos reais da Maré 01, em corpos diversos.</li>
+    <li>Política de troca escrita e publicada.</li>
+  </ul>
+  <p>Método de entrega do código do site: cada mudança passa por commit pequeno e é publicada pelo GitHub Pages. Ainda não há lógica para testar com TDD; os testes entram em R3, quando houver checkout e regra de preço no código.</p>
+</main>
+<footer><div class="wrap"><img src="assets/logo-claro.svg" alt="Marulho"><span>Documento interno.</span></div></footer>
+</body>
+</html>
