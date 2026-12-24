@@ -19,7 +19,7 @@
   <p class="eyebrow">C1 a C3 · Descoberta, valor e negócio</p>
   <h1 style="font-size:clamp(2rem,8vw,3.4rem)">Modelo de negócio</h1>
 
-  <div class="aviso-caixa"><b>Premissas que a Laura precisa confirmar.</b> (1) R$ 25 é o custo de um <b>conjunto</b> (top + calcinha), não de cada peça. (2) Embalagem de R$ 2,50 e custo fixo de R$ 300 por mês são estimativas minhas. (3) Imposto não está nas contas: depende de ela ser MEI ou ME no Simples, e o contador confirma. Tudo isso muda na calculadora abaixo.</div>
+  <div class="aviso-caixa"><b>Correção importante.</b> Os R$ 25 são o custo de <b>cada peça</b> (parte de cima e parte de baixo), então o conjunto custa <b>R$ 50</b>, fora tempo e combustível da compra. Os preços de R$ 39,90 a R$ 49,90 por conjunto que estão nesta página <b>dão prejuízo</b> e precisam ser refeitos: veja a seção "Contas refeitas" abaixo. As tabelas mais antigas partem de R$ 25 por conjunto e estão superadas.<br><br><b>Premissas ainda a confirmar.</b> (1) Preço de R$ 40 a R$ 50: por peça ou por conjunto? (2) Embalagem de R$ 2,50 e custo fixo de R$ 300 por mês são estimativas minhas. (3) Imposto não está nas contas: depende de ela ser MEI ou ME no Simples, e o contador confirma. Tudo isso muda na calculadora abaixo.</div>
 
   <h2>C1. Descoberta</h2>
   <p><b>Problema:</b> a mulher de Fortaleza que quer um biquíni bom, com modelagem firme e visual de marca, ou paga caro em loja de grife, ou compra no comércio popular e leva peça sem personalidade que desmonta no mar.</p>
@@ -83,14 +83,31 @@
   </ul>
   <div class="aviso-caixa"><b>Risco que eu vejo e falo uma vez:</b> frete grátis não cabe nesse preço. Um PAC de peça leve custa em torno de R$ 11 a R$ 20 conforme uma fonte de terceiros, que não bate com a tabela oficial que não consegui abrir. Isso consome metade da sobra. Para Fortaleza, entrega local por motoboy ou retirada; para fora, frete pago pela cliente. Anúncio pago também não cabe: se a sobra é R$ 21, o custo para conquistar uma cliente tem que ficar abaixo disso na primeira compra.</div>
 
+  <h2>Contas refeitas (custo de R$ 50 por conjunto)</h2>
+  <div class="tabela"><table>
+    <tr><th>Preço do conjunto</th><th>Sobra (mix 60% Pix, 40% cartão; embalagem R$ 2,50)</th><th>Margem</th></tr>
+    <tr><td>R$ 49,90 (se fosse o conjunto)</td><td><b>-R$ 3,89</b></td><td>prejuízo</td></tr>
+    <tr><td>R$ 79,90</td><td>R$ 25,33</td><td>32%</td></tr>
+    <tr><td>R$ 89,80 (2 peças a R$ 44,90)</td><td>R$ 34,98</td><td>39%</td></tr>
+    <tr><td>R$ 99,90</td><td>R$ 44,82</td><td>45%</td></tr>
+  </table></div>
+  <p style="font-size:.85rem">Antes de imposto, frete, anúncio e do custo do deslocamento e do seu tempo, que ainda são desconhecidos. Cada R$ 5 de deslocamento por conjunto tira R$ 5 da sobra.</p>
+  <ul>
+    <li><b>Se R$ 40 a R$ 50 é o preço de cada peça:</b> o conjunto sai de R$ 80 a R$ 100 e a conta fecha com margem de 30% a 45%. Mercado de Fortaleza aceita, segundo as faixas que achei (R$ 40 a R$ 80 por biquíni no Centro, fontes fracas).</li>
+    <li><b>Se R$ 40 a R$ 50 é o preço do conjunto:</b> não fecha. O piso para não ter prejuízo é cerca de R$ 54 e, para sobrar R$ 20 por conjunto, cerca de R$ 75.</li>
+    <li><b>Peça solta tem vantagem:</b> a cliente monta o conjunto (top P, calcinha M), o que resolve a maior dor do biquíni online, o tamanho.</li>
+  </ul>
+  <p><b>Alternativa para baixar custo:</b> o custo de R$ 50 vem da compra no varejo. Comprar em volume no atacado de Fortaleza (Centro Fashion, Estação Fashion) costuma reduzir o preço por peça. Peça cotação para 60 a 100 peças antes de fechar o preço de venda.</p>
+
   <h2>Calculadora (mude os números)</h2>
   <div class="calc" id="calc">
-    <label>Custo do conjunto (R$)<input id="custo" type="number" inputmode="decimal" value="25" step="0.5"></label>
-    <label>Preço de venda (R$)<input id="preco" type="number" inputmode="decimal" value="49.90" step="0.5"></label>
+    <label>Custo do conjunto, as 2 peças (R$)<input id="custo" type="number" inputmode="decimal" value="50" step="0.5"></label>
+    <label>Preço de venda do conjunto (R$)<input id="preco" type="number" inputmode="decimal" value="89.80" step="0.5"></label>
     <label>Quantas vendas são no Pix (%)<input id="pix" type="number" inputmode="numeric" value="60" min="0" max="100"></label>
     <label>Taxa do Pix (%)<input id="tpix" type="number" inputmode="decimal" value="0.99" step="0.01"></label>
     <label>Taxa do cartão (%)<input id="tcar" type="number" inputmode="decimal" value="4.98" step="0.01"></label>
     <label>Embalagem por venda (R$)<input id="emb" type="number" inputmode="decimal" value="2.5" step="0.5"></label>
+    <label>Deslocamento e tempo da compra, por conjunto (R$)<input id="desl" type="number" inputmode="decimal" value="0" step="0.5"></label>
     <label>Frete que você absorve por venda (R$)<input id="frete" type="number" inputmode="decimal" value="0" step="0.5"></label>
     <label>Anúncio por venda, se pagar (R$)<input id="ads" type="number" inputmode="decimal" value="0" step="0.5"></label>
     <label>Imposto sobre a venda (%)<input id="imp" type="number" inputmode="decimal" value="0" step="0.1"></label>
@@ -127,7 +144,7 @@
 
 <script>
 (function () {
-  var ids = ["custo","preco","pix","tpix","tcar","emb","frete","ads","imp","fixo","qtd"];
+  var ids = ["custo","preco","pix","tpix","tcar","emb","desl","frete","ads","imp","fixo","qtd"];
   var el = {}; ids.forEach(function (i) { el[i] = document.getElementById(i); });
   function n(i) { var v = parseFloat(el[i].value); return isNaN(v) ? 0 : v; }
   function brl(v) { return "R$ " + v.toFixed(2).replace(".", ","); }
@@ -135,7 +152,7 @@
     var p = n("preco"), pixShare = Math.min(Math.max(n("pix"), 0), 100) / 100;
     var taxa = (pixShare * n("tpix") + (1 - pixShare) * n("tcar")) / 100 * p;
     var imposto = n("imp") / 100 * p;
-    var sobra = p - n("custo") - taxa - imposto - n("emb") - n("frete") - n("ads");
+    var sobra = p - n("custo") - taxa - imposto - n("emb") - n("desl") - n("frete") - n("ads");
     var margem = p > 0 ? sobra / p * 100 : 0;
     document.getElementById("r1").textContent = brl(sobra);
     document.getElementById("r2").textContent = margem.toFixed(0) + "%";
