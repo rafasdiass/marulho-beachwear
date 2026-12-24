@@ -23,7 +23,7 @@
 </head>
 <body>
 <header class="top"><div class="wrap"><a href="index.html"><img src="assets/logo.svg" alt="Marulho"></a>
-<nav><a href="index.html">Site</a><a href="marca.html">Marca</a><a href="negocio.html">Negócio</a><a href="produto.html">Produto</a><a href="vendas.html">Vendas</a></nav></div></header>
+<nav><a href="index.html">Início</a><a href="loja.html">Loja</a><a href="marca.html">Marca</a><a href="logos.html">Logos</a><a href="negocio.html">Negócio</a><a href="produto.html">Produto</a><a href="vendas.html">Vendas</a></nav></div></header>
 
 <main class="wrap doc" style="padding-top:var(--s3);padding-bottom:var(--s5)">
   <p class="eyebrow">C5 a C8 · Produto, telas, sistema e implementação</p>
@@ -75,16 +75,31 @@
   <p class="aviso">Trocas de produtos comprados online têm regras do Código de Defesa do Consumidor (direito de arrependimento em até 7 dias). Confirme com o contador ou advogado como isso se aplica a peças íntimas antes de publicar a política.</p>
   <p><span class="tag pend">gate aberto</span> Filmar mentalmente o caminho de ponta a ponta sem lacuna: a Laura precisa responder os "quem decide" acima.</p>
 
-  <h2>C6. Telas (mobile-first)</h2>
-  <p>Wireframes de baixa fidelidade das telas críticas, na ordem do fluxo de compra. Deslize para o lado. Cada tela tem um único botão principal, em coral sobre fundo escuro ou em azul-petróleo sobre fundo claro, sempre com contraste acima de 4,5:1.</p>
-  <div class="telas">
-    <div class="tela"><h4>1. Home</h4><div class="bl alto">Logo + frase "Entre de cabeça. O biquíni fica."</div><div class="bl">Prova: modelagem firme, Pix, entrega</div><div class="cta coral">Quero o meu</div></div>
-    <div class="tela"><h4>2. Maré 01</h4><div class="bl">3 passos: lista, tamanho, Pix</div><div class="bl alto">Fotos do lote</div><div class="bl"><small>Vagas restantes: 30</small></div><div class="cta">Escolher meu tamanho</div></div>
-    <div class="tela"><h4>3. Tamanho</h4><div class="bl alto">Guia de medidas</div><div class="bl">P · M · G · GG</div><div class="bl"><small>Em dúvida? Fale com a Laura</small></div><div class="cta">Continuar</div></div>
-    <div class="tela"><h4>4. Oferta</h4><div class="bl alto"><b>Preço de estreia</b><br><small>30 primeiras</small></div><div class="bl">Conjunto completo com desconto</div><div class="bl"><small>Troca de tamanho garantida</small></div><div class="cta coral">Pedir no WhatsApp</div></div>
-    <div class="tela"><h4>5. WhatsApp</h4><div class="bl alto">Mensagem pronta: modelo, cor, tamanho</div><div class="bl"><small>Resposta da Laura</small></div><div class="cta">Enviar</div></div>
-    <div class="tela"><h4>6. Confirmação</h4><div class="bl alto">Pix, prazo e peça separada por 24h</div><div class="bl"><small>Verde-espuma: tudo certo</small></div><div class="cta">Mandar comprovante</div></div>
+  <h2>C6. Telas em alta fidelidade (mobile-first)</h2>
+  <p>As seis telas do fluxo de compra, já com a identidade da marca: cores, logo, ícones, ilustração e botões reais. Deslize para o lado. Cada tela tem <b>um único botão principal</b>, com contraste acima de 4,5:1. O wireframe cinza só serve para discutir estrutura; para vender, a cliente precisa <i>desejar</i> antes de entender, então o mockup nasce bonito.</p>
+  <div class="fones" tabindex="0" aria-label="Telas do aplicativo, deslize para o lado">
+    <figure><div class="fone esc"><div class="st"></div><div class="tb"><img src="assets/logo-claro.svg" alt="Marulho"><svg class="ico" style="color:#F6F1E7" aria-hidden="true"><use href="assets/icons.svg#i-bag"/></svg></div><div class="sc"><p class="mini" style="letter-spacing:.14em;color:#7FC6C0;text-transform:uppercase;margin:0">Biquíni · Fortaleza</p><h5>Entre de cabeça.<br><em>O biquíni fica.</em></h5>
+<div style="display:grid;place-items:center;position:relative;height:150px"><div style="position:absolute;width:128px;height:128px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFB08A,#F2744F 55%,#C94A27)"></div><svg style="position:relative;width:150px;--b1:#F6F1E7;--b2:#0B2A33" viewBox="0 0 200 150" aria-hidden="true"><use href="assets/icons.svg#biquini"/></svg></div>
+<div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-shield"/></svg><span>Modelagem firme</span></div><div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-pix"/></svg><span>Pix e cartão</span></div><div class="bt c">Quero o meu <svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></div></div></div><figcaption><b>1. Home</b> · primeira dobra: promessa, prova e um botão</figcaption></figure><figure><div class="fone"><div class="st"></div><div class="tb"><img src="assets/logo.svg" alt="Marulho"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-bag"/></svg></div><div class="sc"><h5>Maré 01</h5><p class="mini" style="margin:0">Lote pequeno. Quando acabar, só na Maré 02.</p>
+<div class="cart" style="background:#E8603C"><svg class="b" style="--b1:#0B2A33;--b2:#F6F1E7" viewBox="0 0 200 150" aria-hidden="true"><use href="assets/icons.svg#biquini"/></svg><div><b>Sol</b><br><span class="mini">coral vivo</span></div></div>
+<div class="cart" style="background:#D9B88F"><svg class="b" style="--b1:#0B2A33;--b2:#F6F1E7" viewBox="0 0 200 150" aria-hidden="true"><use href="assets/icons.svg#biquini"/></svg><div><b>Areia</b><br><span class="mini">neutro firme</span></div></div>
+<div class="cart" style="background:#0B2A33;color:#F6F1E7"><svg class="b" style="--b1:#2F8F8A;--b2:#F6F1E7" viewBox="0 0 200 150" aria-hidden="true"><use href="assets/icons.svg#biquini"/></svg><div><b>Mar</b><br><span class="mini">azul profundo</span></div></div>
+<div><div class="mini" style="display:flex;justify-content:space-between;margin-bottom:4px"><span>Vagas de estreia</span><b>30 de 30</b></div><span class="pg"><i></i></span></div><div class="bt">Escolher meu tamanho</div></div></div><figcaption><b>2. Maré 01</b> · o lote, em três cores e com vagas reais</figcaption></figure><figure><div class="fone"><div class="st"></div><div class="tb"><img src="assets/logo.svg" alt="Marulho"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-bag"/></svg></div><div class="sc"><h5>Qual é o seu tamanho?</h5><p class="mini" style="margin:0">Em cima e embaixo podem ser diferentes. Tudo bem.</p>
+<b>Parte de cima</b><div style="display:flex;gap:8px"><span class="chip">P</span><span class="chip on">M</span><span class="chip">G</span><span class="chip">GG</span></div>
+<b>Parte de baixo</b><div style="display:flex;gap:8px"><span class="chip">P</span><span class="chip">M</span><span class="chip on">G</span><span class="chip">GG</span></div>
+<div class="ln" style="background:#fff;border-radius:12px;padding:10px"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-ruler"/></svg><span>Guia de medidas: meça em 1 minuto com uma fita.</span></div>
+<div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg><span>Em dúvida? A Laura ajuda antes do Pix.</span></div><div class="bt">Continuar <svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></div></div></div><figcaption><b>3. Tamanho</b> · escolha sem medo: guia e ajuda no mesmo lugar</figcaption></figure><figure><div class="fone"><div class="st"></div><div class="tb"><img src="assets/logo.svg" alt="Marulho"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-bag"/></svg></div><div class="sc"><h5>Sua Maré 01</h5>
+<div class="cart" style="background:#fff;border:2px solid #C94A27"><svg class="b" style="--b1:#E8603C;--b2:#0B2A33" viewBox="0 0 200 150" aria-hidden="true"><use href="assets/icons.svg#biquini"/></svg><div><span class="mini">Preço de estreia · 30 primeiras</span><br><b style="font-size:18px">R$ a definir</b></div></div>
+<div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg><span>Troca de tamanho garantida</span></div><div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg><span>Peça separada por 24 horas</span></div><div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg><span>Pix com confirmação na hora</span></div><div class="ln"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-truck"/></svg><span>Entrega local em Fortaleza</span></div>
+<div class="bt"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg> Pedir no WhatsApp</div></div></div><figcaption><b>4. Oferta</b> · o preço entra depois do desejo, com garantia</figcaption></figure><figure><div class="fone"><div class="st"></div><div class="tb" style="background:#1F6F6A;color:#fff;padding:8px 14px;margin-bottom:6px"><b>Laura · Marulho</b><span class="mini">online</span></div><div class="sc" style="background:#EFE7D8;margin-top:-6px;padding-top:12px">
+<div class="bal me">Oi! Quero o meu da Maré 01: <b>Sol</b>, cima <b>M</b>, baixo <b>G</b>.</div>
+<div class="bal">Oi! Separei a sua. Te mando o Pix agora.<br><span class="mini">Prazo: até 2 dias úteis.</span></div>
+<div class="bal me">Perfeito 😍</div>
+<div class="bt" style="background:#1F6F6A">Enviar <svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></div></div></div><figcaption><b>5. WhatsApp</b> · a mensagem já sai pronta</figcaption></figure><figure><div class="fone"><div class="st"></div><div class="tb"><img src="assets/logo.svg" alt="Marulho"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-bag"/></svg></div><div class="sc" style="text-align:center"><div class="ok"><svg class="ico"  aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></div><h5>Sua peça está separada.</h5><p style="margin:0">Faça o Pix em até <b>24 horas</b> e envie o comprovante.</p>
+<div class="cart" style="background:#fff;text-align:left"><svg class="b" style="--b1:#E8603C;--b2:#0B2A33" viewBox="0 0 200 150" aria-hidden="true"><use href="assets/icons.svg#biquini"/></svg><div><b>Maré 01 · Sol</b><br><span class="mini">cima M · baixo G</span></div></div>
+<p class="mini" style="margin:0">Dica: salve o contato da Laura para receber o aviso de entrega.</p><div class="bt">Mandar comprovante</div></div></div><figcaption><b>6. Confirmação</b> · alívio: a peça é sua, sem dúvida</figcaption></figure>
   </div>
+  <p class="aviso">Preço, fotos reais e WhatsApp entram quando a Laura confirmar. A versão navegável está na <a href="loja.html">loja</a>.</p>
   <p><span class="tag pend">gate aberto</span> Passar o fluxo no celular de 5 mulheres sem ajuda e cronometrar até a mensagem do WhatsApp. Meta: menos de 60 segundos.</p>
 
   <h3>Padrões de mobile-first adotados no site</h3>
@@ -148,6 +163,6 @@
   </ul>
   <p>Método de entrega do código do site: cada mudança passa por commit pequeno e é publicada pelo GitHub Pages. Ainda não há lógica para testar com TDD; os testes entram em R3, quando houver checkout e regra de preço no código.</p>
 </main>
-<footer><div class="wrap"><img src="assets/logo-claro.svg" alt="Marulho"><span>Documento interno.</span></div></footer>
+<footer><div class="wrap"><img src="assets/logo-claro.svg" alt="Marulho"><span>Documento interno.</span><div class="assina"><svg class="ico" aria-hidden="true" style="width:1.2em;height:1.2em"><use href="assets/icons.svg#i-heart"/></svg><span>Feito com carinho pela <b>Ayla</b>, para a mamãe.</span></div></div></footer>
 </body>
 </html>
