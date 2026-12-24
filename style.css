@@ -490,3 +490,8 @@ header.top nav::-webkit-scrollbar{display:none}
 .lj-pilulas button[aria-pressed=true]{background:var(--espuma-texto);color:#fff;border-color:transparent}
 @media(min-width:900px){.lj-pilulas{bottom:var(--s2)}}
 @media(prefers-reduced-motion:reduce){.lj-marq .trilho{animation:none}.rv{opacity:1;transform:none;transition:none}}
+
+.lj header.top .lj-logo img{height:34px;width:auto}
+@media(min-width:640px){.lj header.top .lj-logo img{height:40px}}
+.lj-linhas{display:grid;gap:.2rem;font-size:.9rem}.lj-linhas>div{display:flex;justify-content:space-between}
+.lj-frete-dica{margin:0;font-size:.85rem;font-weight:500;color:var(--espuma-texto)}.lj-frete-dica:empty{display:none}
