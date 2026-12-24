@@ -462,3 +462,31 @@ header.top nav::-webkit-scrollbar{display:none}
 #cont[hidden]{display:none}
 .lj header.top .lj-logo img{height:44px}
 @media(min-width:640px){.lj header.top .lj-logo img{height:48px}}
+
+/* loja: atual e interativa */
+.lj-marq{background:var(--sol-claro);color:var(--mar);overflow:hidden;white-space:nowrap;padding:.7rem 0;font-family:var(--serif);font-weight:600;font-size:1.05rem}
+.lj-marq .trilho{display:inline-flex;gap:1.2rem;align-items:center;animation:marq 38s linear infinite;padding-left:1.2rem}
+.lj-marq i{width:.45rem;height:.45rem;border-radius:50%;background:var(--mar);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.rv.on{opacity:1;transform:none}
+.lj-quiz{background:var(--mar);color:var(--sal)}
+.lj-quiz .eyebrow{color:var(--espuma-claro)}.lj-quiz h2{color:var(--sal)}
+.qz{position:relative;margin-top:var(--s2);background:rgba(246,241,231,.06);border:1px solid rgba(246,241,231,.18);border-radius:var(--raio);padding:var(--s2) var(--s2) calc(var(--s2) + 8px);overflow:hidden}
+.qz-p{display:grid;gap:.6rem}.qz-p[hidden],.qz-r[hidden]{display:none}
+.qz-p>b{font-family:var(--serif);font-size:1.3rem;margin-bottom:.2rem}
+.qz-p button{font:inherit;text-align:left;min-height:52px;padding:.7rem 1rem;border-radius:12px;border:1.5px solid rgba(246,241,231,.35);background:transparent;color:var(--sal);cursor:pointer;transition:background .2s,transform .15s,border-color .2s}
+.qz-p button:hover,.qz-p button:focus-visible{background:rgba(246,241,231,.12);border-color:var(--sol-claro);outline:none}
+.qz-p button:active{transform:scale(.98)}
+.qz-r{display:grid;gap:.5rem;justify-items:start}
+.qz-r small{letter-spacing:.12em;text-transform:uppercase;color:var(--espuma-claro);font-size:.75rem}
+.qz-r b{font-family:var(--serif);font-size:2.2rem;color:var(--sol-claro);line-height:1.1}
+.qz-r p{margin:0;line-height:1.5}
+.qz-again{font:inherit;background:none;border:0;color:var(--espuma-claro);text-decoration:underline;min-height:44px;cursor:pointer}
+.qz-bar{position:absolute;left:0;right:0;bottom:0;height:5px;background:rgba(246,241,231,.15)}
+.qz-bar i{display:block;height:100%;width:0;background:var(--sol-claro);transition:width .4s ease}
+.lj-card.destaque{box-shadow:0 0 0 4px var(--sol-claro),0 14px 40px rgba(232,96,60,.35);transition:box-shadow .3s}
+.lj-pilulas{position:fixed;left:var(--s1);bottom:calc(var(--s1) + 72px + env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:column;gap:.5rem;align-items:flex-start}
+.lj-pilulas button{display:flex;align-items:center;gap:.45rem;font:inherit;font-size:.82rem;font-weight:500;min-height:44px;padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(11,42,51,.2);background:rgba(246,241,231,.94);color:var(--mar);box-shadow:0 4px 16px rgba(11,42,51,.18);backdrop-filter:blur(8px);cursor:pointer}
+.lj-pilulas button[aria-pressed=true]{background:var(--espuma-texto);color:#fff;border-color:transparent}
+@media(min-width:900px){.lj-pilulas{bottom:var(--s2)}}
+@media(prefers-reduced-motion:reduce){.lj-marq .trilho{animation:none}.rv{opacity:1;transform:none;transition:none}}
