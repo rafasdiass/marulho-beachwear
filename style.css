@@ -414,3 +414,9 @@ header.top nav::-webkit-scrollbar{display:none}
 .tam-c{align-items:center;justify-content:flex-end;min-height:112px}
 .tam-b{display:block;margin:0 auto .2rem}
 .tam-c .tam-ic{height:42px;display:flex;align-items:flex-end;justify-content:center}
+
+.lj-mix{display:flex;align-items:center;gap:.6rem;min-height:44px;margin:0 0 var(--s1);font-size:.9rem;cursor:pointer}
+.lj-mix input{width:22px;height:22px;accent-color:var(--sol-texto);flex:none}
+.lj-baixo{margin-top:.2rem!important}
+.lj-baixo[hidden]{display:none!important}
+.lj-preco small b{color:var(--sol-texto)}
