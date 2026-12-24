@@ -310,3 +310,76 @@ footer img{height:30px;width:auto}
 
 .logo-img img[src*="logo-c"],.logo-img img[src*="logo-e"]{max-width:230px}
 .opcoes{align-items:start}
+
+/* ===== loja (e-commerce, mobile first) ===== */
+.lj-aviso{background:var(--sol-claro);color:var(--mar);text-align:center;font-size:.8rem;padding:.55rem var(--s2);letter-spacing:.02em}
+.lj header.top .wrap{gap:.75rem}
+.lj header.top nav{display:none}
+.lj-sacola-btn{position:relative;margin-left:auto;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--mar);background:transparent;color:var(--mar);display:grid;place-items:center;cursor:pointer}
+.lj-sacola-btn .ico{width:24px;height:24px}
+.lj-cont{position:absolute;top:-4px;right:-4px;min-width:22px;height:22px;border-radius:11px;background:var(--sol-texto);color:#fff;font-size:.75rem;font-weight:500;display:grid;place-items:center;padding:0 5px}
+.lj-hero{background:var(--mar);color:var(--sal);padding:var(--s3) 0 var(--s4);overflow:hidden}
+.lj-hero h1{font-size:clamp(2.2rem,10vw,3.6rem)}
+.lj-hero h1 em{font-style:normal;color:var(--sol)}
+.lj-hero .lead{margin:var(--s2) 0 var(--s3);color:#d9e6e4;font-size:1.1rem}
+.lj-hero .btn{background:var(--sol-claro);color:var(--mar)}
+.lj-hero .eyebrow{color:var(--espuma-claro)}
+.lj-vis{margin-top:var(--s3)}
+.lj-vis svg{width:min(74vw,300px);height:auto}
+.lj-confianca{background:#fff;border-bottom:1px solid rgba(11,42,51,.08)}
+.lj-confianca .wrap{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2);padding-top:var(--s2);padding-bottom:var(--s2)}
+.lj-confianca div{display:flex;gap:.55rem;align-items:flex-start;font-size:.78rem;line-height:1.3}
+.lj-confianca b{display:block;font-size:.85rem}
+.lj-confianca .ico{flex:none;color:var(--espuma-texto);width:26px;height:26px}
+.lj-sec{padding:var(--s4) 0}
+.lj-branca{background:#fff}
+.lj-grade{display:grid;grid-template-columns:1fr;gap:var(--s3);margin-top:var(--s2)}
+.lj-card{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 2px 0 rgba(11,42,51,.06),0 8px 24px rgba(11,42,51,.06)}
+.lj-foto{position:relative;aspect-ratio:4/3;display:grid;place-items:center}
+.lj-foto svg{width:62%;max-width:230px;height:auto}
+.lj-selo{position:absolute;top:.75rem;left:.75rem;background:var(--sal);color:var(--mar);border-radius:999px;padding:.3rem .7rem;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+.lj-info{padding:var(--s2)}
+.lj-info h3{font-size:1.35rem;margin:0}
+.lj-desc{margin:.2rem 0 .6rem;font-size:.9rem;opacity:.85}
+.lj-preco{margin:0 0 var(--s2);display:flex;flex-direction:column}
+.lj-preco b{font-family:var(--serif);font-size:2rem;line-height:1;color:var(--mar)}
+.lj-preco small{font-size:.78rem;color:var(--espuma-texto);margin-top:.25rem}
+.lj-tams{border:0;padding:0;margin:0 0 var(--s2);display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.lj-tams legend{float:left;margin-right:.8rem;font-size:.85rem;font-weight:500;padding:0}
+.lj-tams label{position:relative}
+.lj-tams input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.lj-tams span{display:grid;place-items:center;width:52px;height:48px;border:1.5px solid rgba(11,42,51,.35);border-radius:12px;font-weight:500;background:#fff}
+.lj-tams input:checked+span{background:var(--mar);color:var(--sal);border-color:var(--mar)}
+.lj-tams input:focus-visible+span{outline:3px solid var(--espuma-texto);outline-offset:2px}
+.lj-erro{color:#a3341a;font-size:.85rem;margin:-.6rem 0 .7rem}
+.lj-fundo{position:fixed;inset:0;background:rgba(11,42,51,.55);z-index:40}
+.lj-gaveta{position:fixed;z-index:50;background:var(--sal);color:var(--mar);left:0;right:0;bottom:0;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:var(--s2) var(--s2) calc(var(--s3) + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:var(--s1)}
+.lj-gav-topo{display:flex;justify-content:space-between;align-items:center}
+.lj-gav-topo h2{margin:0;font-size:1.4rem}
+.lj-gav-topo button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(11,42,51,.08);font-size:1.6rem;cursor:pointer;color:var(--mar)}
+.lj-item{display:flex;justify-content:space-between;align-items:center;gap:var(--s1);padding:.8rem 0;border-bottom:1px solid rgba(11,42,51,.12)}
+.lj-item small{display:block;opacity:.8}
+.lj-qtd{display:flex;align-items:center;gap:.4rem}
+.lj-qtd button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--mar);background:#fff;font-size:1.3rem;cursor:pointer;color:var(--mar)}
+.lj-qtd span{min-width:1.5rem;text-align:center;font-weight:500}
+.lj-vazia{padding:var(--s2) 0;opacity:.8}
+.lj-total{display:flex;justify-content:space-between;align-items:baseline;font-size:1.1rem;padding:.4rem 0}
+.lj-total b{font-family:var(--serif);font-size:1.7rem}
+.lj-nota{font-size:.8rem;opacity:.8;margin:0}
+.lj .barra{display:flex}
+.lj .barra[hidden],.lj-gaveta[hidden],.lj-fundo[hidden]{display:none}
+@media(min-width:640px){.lj-grade{grid-template-columns:repeat(3,1fr)}.lj-confianca .wrap{grid-template-columns:repeat(4,1fr)}.lj-gaveta{left:auto;top:0;width:420px;max-height:none;border-radius:20px 0 0 20px}}
+@media(min-width:900px){.lj header.top nav{display:flex;margin-left:auto}.lj-sacola-btn{margin-left:var(--s2)}.lj-hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:var(--s4)}.lj-hero .btn{width:auto;display:inline-flex}.lj-vis{margin-top:0}.lj-vis svg{width:360px}.lj .barra{display:none!important}}
+
+.lj-voltar{display:inline-flex;align-items:center;gap:.25rem;min-height:44px;padding:0 .6rem 0 .2rem;color:var(--mar);text-decoration:none;font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.lj header.top img{height:28px}
+@media(max-width:380px){.lj-voltar span{display:none}}
+
+.logo-img{display:flex;align-items:center;justify-content:center;min-height:150px}
+.logo-img img{width:auto;max-width:88%;max-height:110px;height:auto}
+.logo-img img[src*="logo-c"],.logo-img img[src*="logo-e"]{max-height:190px;max-width:70%}
+.lj-foto svg{height:auto;aspect-ratio:200/150}
+header.top img{height:24px;width:auto;flex:none}
+header.top .wrap{gap:.75rem}
+header.top nav{min-width:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+header.top nav::-webkit-scrollbar{display:none}
