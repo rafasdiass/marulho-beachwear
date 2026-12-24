@@ -299,3 +299,14 @@ footer img{height:30px;width:auto}
 .lista-ok{list-style:none;padding:0;margin:var(--s2) 0;display:grid;gap:.6rem}
 .lista-ok li{display:flex;gap:.6rem;align-items:flex-start}.lista-ok .ico{color:var(--espuma-texto);margin-top:.15rem}
 .lead-doc{font-size:1.1rem;margin:var(--s1) 0 var(--s2)}
+
+.opcoes{display:grid;gap:var(--s2);grid-template-columns:1fr;margin-top:var(--s2)}
+.opcao{background:#fff;border-radius:var(--raio);padding:var(--s1);border:2px solid transparent;box-shadow:0 2px 0 rgba(11,42,51,.06);display:flex;flex-direction:column;gap:.5rem}
+.opcao.rec-op{border-color:var(--sol-texto)}
+.logo-img{min-height:130px;padding:var(--s2)!important}
+.logo-img img{width:100%;max-width:340px;height:auto;display:block}
+@media(min-width:640px){.opcoes{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.opcoes{grid-template-columns:repeat(3,1fr)}}
+
+.logo-img img[src*="logo-c"],.logo-img img[src*="logo-e"]{max-width:230px}
+.opcoes{align-items:start}
